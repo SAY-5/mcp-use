@@ -110,3 +110,16 @@ export type {
   PromptCallback,
   PromptDefinition,
 } from "./prompts.js";
+export type {
+  ProxyConnection,
+  ProxyHttpConfig,
+  ProxyOAuthOptions,
+  ProxyOptions,
+  ProxyProgress,
+  ProxyPrompt,
+  ProxyRequestOptions,
+  ProxyResource,
+  ProxyServerConfig,
+  ProxyStdioConfig,
+  ProxyTool,
+} from "./proxy.js";
