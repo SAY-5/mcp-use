@@ -86,9 +86,11 @@ describe("published CLI boundaries", () => {
     }
   });
 
-  it("keeps dist/index.js under sixty-one KiB", async () => {
+  it("keeps dist/index.js under sixty-two KiB", async () => {
     const bytes = (await stat(new URL("index.js", DIST))).size;
-    expect(bytes).toBeLessThanOrEqual(61 * 1024);
+    // The landing renderer is a lazy sibling entry; the root pays only for
+    // HTML negotiation and auth-aware route dispatch.
+    expect(bytes).toBeLessThanOrEqual(62 * 1024);
   });
 
   it("keeps the unpacked framework artifact below five MiB", async () => {
